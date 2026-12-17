@@ -1,0 +1,4 @@
+.shipping-quote { border: 1px solid var(--line); border-radius: 10px; padding: 12px; background: #fffaf8; }
+.shipping-quote .status { margin-top: 8px; }
+.shipping-option { display: flex; justify-content: space-between; gap: 12px; padding: 8px 0; border-bottom: 1px solid var(--line); }
+.shipping-option:last-child { border-bottom: 0; }

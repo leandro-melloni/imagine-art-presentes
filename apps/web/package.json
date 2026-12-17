@@ -1,0 +1,27 @@
+{
+  "name": "imagine-art-web",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "node node_modules/vite/bin/vite.js build && node scripts/copy-404.mjs && node scripts/validate-dist-security.mjs",
+    "preview": "vite preview",
+    "test:web": "deno test --allow-env --allow-net tests",
+    "test:category-routes": "node --experimental-strip-types --test tests/category-routes.test.mjs",
+    "typecheck": "tsc --noEmit",
+    "lint": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.8",
+    "@vercel/analytics": "^2.0.1",
+    "@vercel/speed-insights": "^2.0.0",
+    "fflate": "^0.8.3",
+    "jspdf": "^4.2.1",
+    "jspdf-autotable": "^5.0.8"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3",
+    "vite": "^7.3.5"
+  }
+}

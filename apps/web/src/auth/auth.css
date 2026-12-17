@@ -1,0 +1,399 @@
+.account-shell {
+  max-width: 76rem;
+  margin: 2rem auto 4rem;
+  padding: 0 1rem;
+  display: grid;
+  gap: 1.25rem;
+}
+
+.account-hero {
+  display: flex;
+  justify-content: space-between;
+  gap: 1.5rem;
+  align-items: end;
+  padding: 1.5rem 1.6rem;
+  border-radius: 28px;
+  border: 1px solid color-mix(in srgb, var(--line) 76%, white);
+  background:
+    radial-gradient(circle at top right, rgba(217, 130, 138, 0.18), transparent 36%),
+    linear-gradient(135deg, rgba(255, 255, 255, 0.96), rgba(255, 248, 246, 0.96));
+  box-shadow: var(--shadow);
+}
+
+.account-hero-copy {
+  display: grid;
+  gap: 0.4rem;
+  max-width: 44rem;
+}
+
+.account-eyebrow,
+.section-kicker {
+  font-size: 0.7rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-weight: 800;
+  color: #c26f77;
+}
+
+.account-hero h2 {
+  margin: 0;
+  font: 700 clamp(2rem, 4vw, 3.1rem) Georgia, serif;
+  color: var(--ink);
+}
+
+.account-hero p {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.7;
+  max-width: 38rem;
+}
+
+.account-hero-badges,
+.support-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.account-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.65rem 0.9rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.86);
+  border: 1px solid color-mix(in srgb, var(--line) 70%, white);
+  color: var(--ink);
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.account-grid {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.account-layout {
+  display: grid;
+  grid-template-columns: minmax(240px, 280px) minmax(0, 1fr);
+  gap: 1.25rem;
+  align-items: start;
+}
+
+.account-sidebar {
+  position: sticky;
+  top: 1rem;
+}
+
+.account-sidebar h3 {
+  margin: 0.1rem 0 0;
+  font: 700 1.4rem Georgia, serif;
+  color: var(--ink);
+}
+
+.account-nav {
+  display: grid;
+  gap: 0.75rem;
+  margin-top: 0.35rem;
+}
+
+.account-nav-item {
+  display: grid;
+  gap: 0.25rem;
+  width: 100%;
+  text-align: left;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 0.95rem 1rem;
+  background: #fff;
+  color: var(--ink);
+  cursor: pointer;
+  transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease, background 0.16s ease;
+}
+
+.account-nav-item strong {
+  font-size: 0.98rem;
+}
+
+.account-nav-item span {
+  color: var(--muted);
+  font-size: 0.88rem;
+  line-height: 1.45;
+}
+
+.account-nav-item:hover {
+  transform: translateY(-1px);
+  border-color: color-mix(in srgb, var(--rose) 26%, var(--line));
+  box-shadow: 0 8px 18px rgba(133, 93, 98, 0.08);
+}
+
+.account-nav-item.on {
+  background: linear-gradient(135deg, #fff7f7, #ffffff);
+  border-color: color-mix(in srgb, var(--rose) 32%, var(--line));
+  box-shadow: 0 10px 24px rgba(192, 111, 119, 0.12);
+}
+
+.account-sidebar-footnote {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  line-height: 1.6;
+  font-size: 0.92rem;
+}
+
+.account-content-panel {
+  min-height: 100%;
+}
+
+.account-grid-profile {
+  grid-template-columns: minmax(0, 1.15fr) minmax(280px, 0.85fr);
+}
+
+.account-grid-profile .section-card:last-child {
+  grid-column: 1 / -1;
+}
+
+.section-card {
+  display: grid;
+  gap: 1rem;
+  padding: 1.35rem;
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.96);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: flex-start;
+}
+
+.section-heading h3 {
+  margin: 0.1rem 0 0;
+  font: 700 clamp(1.3rem, 2.2vw, 1.8rem) Georgia, serif;
+  color: var(--ink);
+}
+
+.section-heading p {
+  margin: 0;
+  max-width: 30rem;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.info-list {
+  display: grid;
+  gap: 0.45rem;
+  margin: 0;
+  padding-left: 1.1rem;
+  color: var(--muted);
+  line-height: 1.65;
+}
+
+.privacy-note-premium {
+  background:
+    radial-gradient(circle at top left, rgba(121, 168, 137, 0.12), transparent 30%),
+    linear-gradient(135deg, rgba(255, 255, 255, 0.95), rgba(246, 249, 247, 0.95));
+}
+
+.support-card {
+  background:
+    radial-gradient(circle at top right, rgba(217, 130, 138, 0.12), transparent 28%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.98), rgba(255, 248, 246, 0.96));
+}
+
+.support-card h3,
+.privacy-note-premium h3 {
+  margin: 0;
+  font: 700 1.45rem Georgia, serif;
+  color: var(--ink);
+}
+
+.support-card p,
+.privacy-note-premium p {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.65;
+}
+
+.support-card a,
+.privacy-note-premium a {
+  color: var(--rose);
+  font-weight: 700;
+}
+
+.support-card a:hover,
+.privacy-note-premium a:hover {
+  color: var(--primary-2);
+}
+
+.auth-form {
+  display: grid;
+  gap: 1rem;
+}
+
+.auth-form label {
+  display: grid;
+  gap: 0.38rem;
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.auth-form input,
+.auth-form select,
+.auth-form textarea {
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 0.85rem 0.95rem;
+  background: #fff;
+  color: var(--ink);
+  transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
+}
+
+.auth-form input:focus,
+.auth-form select:focus,
+.auth-form textarea:focus {
+  outline: none;
+  border-color: color-mix(in srgb, var(--rose) 58%, white);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--rose) 18%, transparent);
+}
+
+.auth-form button,
+.btn.ghost {
+  cursor: pointer;
+}
+
+.btn.ghost {
+  background: transparent;
+  color: var(--ink);
+  border: 1px solid var(--line);
+  box-shadow: none;
+}
+
+.btn.ghost:hover {
+  background: #fff8f7;
+  color: var(--ink);
+}
+
+.address-list {
+  display: grid;
+  gap: 0.9rem;
+  margin: 0.2rem 0 0;
+}
+
+.address-card {
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 1rem;
+  background: linear-gradient(180deg, #fff, #fffaf9);
+  display: grid;
+  gap: 0.8rem;
+}
+
+.address-card-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.address-card p {
+  margin: 0;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+.address-default {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  padding: 0.25rem 0.6rem;
+  color: #166534;
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  font-size: 0.76rem;
+  font-weight: 800;
+}
+
+.address-card-actions {
+  flex-wrap: wrap;
+  margin-top: 0.1rem;
+}
+
+.address-form {
+  border-top: 1px solid var(--line);
+  padding-top: 1rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.address-form label:nth-child(2),
+.address-form label:nth-child(3),
+.address-form label:nth-child(4),
+.address-form label:nth-child(7),
+.address-form label:nth-child(8) {
+  grid-column: span 2;
+}
+
+.check-label {
+  display: flex !important;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.check-label input {
+  width: auto;
+}
+
+.loading-state,
+.empty-state {
+  color: var(--muted);
+  padding: 0.9rem;
+  margin: 0;
+}
+
+@media (max-width: 920px) {
+  .account-hero,
+  .section-heading {
+    flex-direction: column;
+    align-items: start;
+  }
+
+  .account-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .account-sidebar {
+    position: static;
+  }
+
+  .account-grid-profile {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .account-shell {
+    padding: 0 0.75rem;
+  }
+
+  .account-hero {
+    padding: 1.15rem;
+  }
+
+  .section-card {
+    padding: 1rem;
+    border-radius: 20px;
+  }
+
+  .address-form {
+    grid-template-columns: 1fr;
+  }
+
+  .address-form label {
+    grid-column: span 1 !important;
+  }
+}

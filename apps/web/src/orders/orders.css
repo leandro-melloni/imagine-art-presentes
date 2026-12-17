@@ -1,0 +1,186 @@
+.account-shell-orders .account-hero {
+  background:
+    radial-gradient(circle at top right, rgba(121, 168, 137, 0.16), transparent 33%),
+    linear-gradient(135deg, rgba(255, 255, 255, 0.96), rgba(246, 249, 247, 0.96));
+}
+
+.account-grid-orders {
+  grid-template-columns: minmax(0, 1.2fr) minmax(320px, 0.8fr);
+}
+
+.section-stack {
+  display: grid;
+  gap: 1.25rem;
+  align-content: start;
+}
+
+.orders-card {
+  min-height: 100%;
+}
+
+.orders-list {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.order-card {
+  display: grid;
+  gap: 0.95rem;
+  padding: 1rem 1.05rem;
+  border-radius: 18px;
+  border: 1px solid var(--line);
+  background:
+    radial-gradient(circle at top right, rgba(217, 130, 138, 0.08), transparent 25%),
+    linear-gradient(180deg, #fff, #fffaf9);
+}
+
+.order-card-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: flex-start;
+}
+
+.order-label {
+  display: inline-flex;
+  padding: 0.25rem 0.6rem;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--soft);
+  color: var(--muted);
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.order-card h3 {
+  margin: 0.45rem 0 0;
+  font: 700 1.25rem Georgia, serif;
+  color: var(--ink);
+}
+
+.order-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.35rem 0.7rem;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  border: 1px solid transparent;
+  background: #f4efe9;
+  color: #7a5f43;
+}
+
+.order-badge[data-state='approved'] {
+  color: #166534;
+  background: #f0fdf4;
+  border-color: #bbf7d0;
+}
+
+.order-badge[data-state='pending'],
+.order-badge[data-state='created'] {
+  color: #92400e;
+  background: #fffbeb;
+  border-color: #fde68a;
+}
+
+.order-badge[data-state='declined'],
+.order-badge[data-state='cancelled'],
+.order-badge[data-state='failed'] {
+  color: #991b1b;
+  background: #fef2f2;
+  border-color: #fecaca;
+}
+
+.order-summary {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.order-summary div {
+  display: grid;
+  gap: 0.15rem;
+  padding: 0.8rem;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid color-mix(in srgb, var(--line) 80%, white);
+}
+
+.order-summary span {
+  color: var(--muted);
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-weight: 800;
+}
+
+.order-summary strong {
+  font: 700 1rem Georgia, serif;
+  color: var(--ink);
+}
+
+.order-meta {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.92rem;
+  line-height: 1.6;
+}
+
+.privacy-form {
+  display: grid;
+  gap: 1rem;
+}
+
+.privacy-form label {
+  display: grid;
+  gap: 0.38rem;
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.privacy-form select {
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 0.85rem 0.95rem;
+  background: #fff;
+  color: var(--ink);
+}
+
+.privacy-form select:focus {
+  outline: none;
+  border-color: color-mix(in srgb, var(--rose) 58%, white);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--rose) 18%, transparent);
+}
+
+.privacy-form .toolbar {
+  flex-wrap: wrap;
+}
+
+.mini {
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+.support-card .info-list {
+  margin-top: 0.2rem;
+}
+
+@media (max-width: 920px) {
+  .account-grid-orders {
+    grid-template-columns: 1fr;
+  }
+
+  .order-summary {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .order-card-top {
+    flex-direction: column;
+  }
+}

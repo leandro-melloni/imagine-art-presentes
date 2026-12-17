@@ -1,0 +1,14 @@
+node_modules/
+Imagine_Art_Loja_Completa (1).html
+.env
+.env.*
+!.env.example
+package-lock.json
+!apps/web/package-lock.json
+dist/
+build/
+*.log
+coverage/
+.DS_Store
+Thumbs.db
+supabase
